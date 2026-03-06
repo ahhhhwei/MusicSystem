@@ -1,6 +1,7 @@
 #include "music.h"
 #include "ui_music.h"
 #include <QMouseEvent>
+#include <QGraphicsDropShadowEffect>
 
 Music::Music(QWidget *parent)
     : QWidget(parent)
@@ -18,6 +19,14 @@ Music::~Music()
 void Music::initUi()
 {
     this->setWindowFlag(Qt::FramelessWindowHint);
+    // 设置窗口背景透明
+    setAttribute(Qt::WA_TranslucentBackground);
+    // 给窗口设置阴影效果
+    QGraphicsDropShadowEffect* shadowEffect = new QGraphicsDropShadowEffect(this);
+    shadowEffect->setOffset(0, 0);
+    shadowEffect->setColor("#000000");
+    shadowEffect->setBlurRadius(10);
+    setGraphicsEffect(shadowEffect);
 }
 
 
