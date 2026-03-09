@@ -27,6 +27,13 @@ void Music::initUi()
     shadowEffect->setColor("#000000");
     shadowEffect->setBlurRadius(10);
     setGraphicsEffect(shadowEffect);
+    // 设置 btForm 的图标和文本信息
+    ui->recommand->setIconAndText(":/images/rec.png", "推荐", 0);
+    ui->radio->setIconAndText(":/images/radio.png", "电台", 1);
+    ui->music->setIconAndText(":/images/music.png", "音乐馆", 2);
+    ui->like->setIconAndText(":/images/like.png", "我喜欢", 3);
+    ui->local->setIconAndText(":/images/local.png", "本地下载", 4);
+    ui->recent->setIconAndText(":/images/recent.png", "最近播放", 5);
 }
 
 

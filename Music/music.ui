@@ -106,6 +106,12 @@
             </property>
             <item>
              <widget class="QLabel" name="logo">
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>0</height>
+               </size>
+              </property>
               <property name="styleSheet">
                <string notr="true">#logo
 {
@@ -449,17 +455,17 @@ QWidget#settingBox QPushButton:hover
                    </widget>
                   </item>
                   <item>
-                   <widget class="QWidget" name="recommand" native="true">
+                   <widget class="BtForm" name="recommand" native="true">
                     <property name="styleSheet">
                      <string notr="true"/>
                     </property>
                    </widget>
                   </item>
                   <item>
-                   <widget class="QWidget" name="audio" native="true"/>
+                   <widget class="BtForm" name="radio" native="true"/>
                   </item>
                   <item>
-                   <widget class="QWidget" name="music" native="true"/>
+                   <widget class="BtForm" name="music" native="true"/>
                   </item>
                  </layout>
                 </widget>
@@ -473,6 +479,21 @@ QWidget#settingBox QPushButton:hover
                   <item>
                    <widget class="QWidget" name="widget_5" native="true">
                     <layout class="QVBoxLayout" name="verticalLayout_7">
+                     <property name="spacing">
+                      <number>0</number>
+                     </property>
+                     <property name="leftMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="topMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="rightMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="bottomMargin">
+                      <number>0</number>
+                     </property>
                      <item>
                       <widget class="QLabel" name="myMusicText">
                        <property name="text">
@@ -481,17 +502,17 @@ QWidget#settingBox QPushButton:hover
                       </widget>
                      </item>
                      <item>
-                      <widget class="QWidget" name="like" native="true"/>
+                      <widget class="BtForm" name="like" native="true"/>
                      </item>
                      <item>
-                      <widget class="QWidget" name="local" native="true">
+                      <widget class="BtForm" name="local" native="true">
                        <property name="styleSheet">
                         <string notr="true"/>
                        </property>
                       </widget>
                      </item>
                      <item>
-                      <widget class="QWidget" name="recent" native="true"/>
+                      <widget class="BtForm" name="recent" native="true"/>
                      </item>
                     </layout>
                    </widget>
@@ -898,6 +919,14 @@ QPushButton:hover
    </item>
   </layout>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>BtForm</class>
+   <extends>QWidget</extends>
+   <header location="global">btform.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
  <resources/>
  <connections/>
 </ui>
