@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VolumeTool</class>
+ <widget class="QWidget" name="VolumeTool">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>100</width>
+    <height>350</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>音量</string>
+  </property>
+  <widget class="QWidget" name="volumeWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>8</x>
+     <y>8</y>
+     <width>84</width>
+     <height>321</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QWidget#volumeWidget {
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+QLabel#volumeRatio {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#silenceBtn {
+    color: #0f766e;
+    background-color: #ecfeff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+QPushButton#silenceBtn:hover {
+    background-color: #ccfbf1;
+}
+QPushButton#silenceBtn:pressed {
+    background-color: #99f6e4;
+}
+QFrame#inLine {
+    background-color: #e2e8f0;
+    border: none;
+    border-radius: 2px;
+}
+QFrame#outLine {
+    background-color: #14b8a6;
+    border: none;
+    border-radius: 2px;
+}
+QPushButton#sliderHandle {
+    background-color: #ffffff;
+    border: 3px solid #14b8a6;
+    border-radius: 8px;
+}</string>
+   </property>
+   <widget class="QWidget" name="volumeBox" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>84</width>
+      <height>228</height>
+     </rect>
+    </property>
+    <widget class="QFrame" name="inLine">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>28</y>
+       <width>4</width>
+       <height>172</height>
+      </rect>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+    </widget>
+    <widget class="QFrame" name="outLine">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>28</y>
+       <width>4</width>
+       <height>172</height>
+      </rect>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="sliderHandle">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>20</y>
+       <width>16</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="volumeRatio">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>228</y>
+      <width>84</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>20%</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="silenceBtn">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>268</y>
+      <width>68</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="text">
+     <string>静音</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

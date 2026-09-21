@@ -1,3 +1,21 @@
-*.pro
+# Qt Creator user settings
+*.pro.user
+*.pro.user.*
 *.user
-*.ts
+
+# Generated build artifacts
+build/
+dist/
+debug/
+release/
+Makefile*
+.qmake.stash
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+
+# Runtime data
+*.db
+*.db-journal

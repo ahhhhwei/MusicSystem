@@ -1,32 +1,58 @@
 #ifndef MUSIC_H
 #define MUSIC_H
 
-#include <QWidget>
+#include <QSqlDatabase>
+#include <QString>
+#include <QUrl>
 
-QT_BEGIN_NAMESPACE
-namespace Ui { class Music; }
-QT_END_NAMESPACE
-
-class Music : public QWidget
+class Music
 {
-    Q_OBJECT
-
 public:
-    Music(QWidget *parent = nullptr);
-    ~Music();
+    Music();
+    explicit Music(const QUrl &url);
 
-    void initUi();
+    void setMusicId(const QString &musicId);
+    void setMusicName(const QString &musicName);
+    void setMusicSinger(const QString &musicSinger);
+    void setMusicAlbum(const QString &musicAlbum);
+    void setMusicDuration(qint64 duration);
+    void setIsLike(bool isLike);
+    void setIsHistory(bool isHistory);
+    void setMusicUrl(const QUrl &musicUrl);
+    void setAddedAt(qint64 addedAt);
+    void setLastPlayedAt(qint64 lastPlayedAt);
 
-private slots:
-    void on_quit_clicked();
+    QString getMusicName() const;
+    QString getMusicSinger() const;
+    QString getMusicAlbum() const;
+    qint64 getMusicDuration() const;
+    bool getIsLike() const;
+    bool getIsHistory() const;
+    QUrl getMusicUrl() const;
+    QString getMusicId() const;
+    qint64 getAddedAt() const;
+    qint64 getLastPlayedAt() const;
 
-protected:
-    void mouseMoveEvent(QMouseEvent *event);
-    void mousePressEvent(QMouseEvent *event);
-
+    void applyMetadata(const QString &name,
+                       const QString &singer,
+                       const QString &album,
+                       qint64 mediaDuration);
+    QString getLrcFilePath() const;
+    bool saveToDatabase(const QSqlDatabase &database) const;
 
 private:
-    Ui::Music *ui;
-    QPoint dragPosition;
+    void parseMediaMetaMusic();
+
+    QString musicId;
+    QString musicName;
+    QString musicSinger;
+    QString musicAlbum;
+    qint64 duration;
+    bool isLike;
+    bool isHistory;
+    QUrl musicUrl;
+    qint64 addedAt;
+    qint64 lastPlayedAt;
 };
+
 #endif // MUSIC_H
